@@ -10,6 +10,8 @@
   --font-size-big-subheading-mobile: 1.6rem;
   --font-size-subheading-desktop: 2.5rem;
   --font-size-subheading-mobile: 1.25rem;
+  --font-size-nav-desktop: 2.25rem;
+  --font-size-nav-item: 1.5rem;
   --font-size-text: 1.25rem;
   --font-size-text-mobile: 0.75rem;
   --font-lineheight-main: 102%;
@@ -94,4 +96,28 @@
   font-style: var(--font-style-bold);
   text-transform: none;
   letter-spacing: normal;
+}
+.nav-links {
+  li {
+    font-family: var(--font-family-body);
+    font-optical-sizing: var(--font-optical-sizing);
+    font-size: var(--font-size-nav-desktop);
+    font-weight: var(--font-weight-extra-bold);
+    font-style: var(--font-style-extra-bold);
+    text-transform: none;
+    letter-spacing: normal;
+    text-decoration: none;
+  }
+}
+.nav-second-links {
+  li {
+    font-family: var(--font-family-body);
+    font-optical-sizing: var(--font-optical-sizing);
+    font-size: var(--font-size-nav-item);
+    font-weight: var(--font-weight-extra-bold);
+    font-style: var(--font-style-extra-bold);
+    text-transform: none;
+    letter-spacing: normal;
+    text-decoration: none;
+  }
 }
