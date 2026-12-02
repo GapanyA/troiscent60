@@ -26,7 +26,8 @@
   --font-letter-spacing-big: -5%;
   --font-letter-spacing-small: -3%;
 }
-.heading-1 {
+.heading-1,
+article h2 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-heading);
@@ -54,7 +55,8 @@
   text-transform: var(--text-transform-heading);
   letter-spacing: var(--font-letter-spacing-big);
 }
-.sub-heading-2 {
+.sub-heading-2,
+article p {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-subheading);
@@ -73,7 +75,9 @@
   text-transform: var(--text-transform-heading);
   letter-spacing: var(--font-letter-spacing-big);
 }
-.text-1 {
+.text-1,
+.other,
+.first {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-text);
@@ -115,6 +119,15 @@
     letter-spacing: normal;
     text-decoration: none;
   }
+}
+button p {
+  font-family: var(--font-family-body);
+  font-optical-sizing: var(--font-optical-sizing);
+  font-size: var(--font-size-nav-item);
+  font-weight: var(--font-weight-regular);
+  font-style: var(--font-style-normal);
+  text-transform: none;
+  letter-spacing: normal;
 }
 @media (min-width: 48rem) {
   :root {

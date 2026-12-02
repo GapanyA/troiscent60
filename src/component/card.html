@@ -1,0 +1,21 @@
+<article
+  class="{{ type == 'alaune' ? 'alaune' : type == 'small' ? 'small' : type == 'medium' ? 'medium' : type == 'large' ? 'large' : type == 'big' ? 'big' : '' }}"
+>
+  <img src="{{ img }}" alt="{{ alt }}" />
+  <div>
+    <include
+      src="./component/filters.html"
+      locals='{"category": "first", "filter": "Concert"}'
+    ></include>
+    <include
+      src="./component/filters.html"
+      locals='{"category": "other", "filter": "Nouveau"}'
+    ></include>
+  </div>
+  <h2>{{title}}</h2>
+  <p>{{description}}</p>
+  <include
+    src="./component/button.html"
+    locals='{"icon": "no", "label": "Voir plus"}'
+  ></include>
+</article>

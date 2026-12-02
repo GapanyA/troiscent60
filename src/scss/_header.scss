@@ -1,7 +1,7 @@
 header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-end;
   background-color: var(--color-accent);
   padding: var(--layout-medium) var(--layout-large);
   color: var(--color-text);
@@ -20,7 +20,7 @@ a {
 }
 
 .nav-second-links {
-  position: fixed;
+  position: absolute;
   color: var(--color-text);
   background-color: var(--color-accent);
   display: flex;
@@ -54,6 +54,9 @@ a {
   width: fit-content;
 }
 @media (min-width: 48rem) {
+  header {
+    align-items: center;
+  }
   #navcat {
     display: flex;
     flex-direction: row;

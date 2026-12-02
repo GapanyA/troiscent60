@@ -8,6 +8,7 @@ const chevronUp = document.querySelector("#chevronup");
 const mobileLinks = document.querySelector(".mobilelinks");
 
 menu.addEventListener("click", () => {
+  console.log("Menu clicked");
   nav.classList.remove("hidden");
   menu.classList.add("hidden");
   cross.classList.remove("hidden");

@@ -1,0 +1,20 @@
+article {
+  overflow: hidden;
+  color: var(--color-text);
+}
+
+img {
+  width: 40%;
+  height: auto;
+}
+.alaune {
+  background-image: url("../img/orelsan-1.jpg?as=webp");
+  background-position: 45% -50px;
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+  height: 95vh;
+
+  img {
+    display: none;
+  }
+}
