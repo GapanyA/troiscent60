@@ -2,18 +2,13 @@
   --font-family-heading: "Hanken Grotesk", sans-serif;
   --font-family-body: "Host Grotesk", sans-serif;
   --font-optical-sizing: auto;
-  --font-size-heading-desktop: 8rem;
-  --font-size-heading-mobile: 2.5rem;
-  --font-size-smaller-heading-desktop: 4.5rem;
-  --font-size-smaller-heading-mobile: 2rem;
-  --font-size-big-subheading-desktop: 4rem;
-  --font-size-big-subheading-mobile: 1.6rem;
-  --font-size-subheading-desktop: 2.5rem;
-  --font-size-subheading-mobile: 1.25rem;
-  --font-size-nav-desktop: 2.25rem;
+  --font-size-heading: 2.5rem;
+  --font-size-smaller-heading: 2rem;
+  --font-size-big-subheading: 1.6rem;
+  --font-size-subheading: 1.25rem;
+  --font-size-nav: 2.25rem;
   --font-size-nav-item: 1.5rem;
-  --font-size-text: 1.25rem;
-  --font-size-text-mobile: 0.75rem;
+  --font-size-text: 0.75rem;
   --font-lineheight-main: 102%;
   --font-lineheight-smaller: 100%;
   --font-weight-light: 300;
@@ -34,7 +29,7 @@
 .heading-1 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
-  font-size: var(--font-size-heading-desktop);
+  font-size: var(--font-size-heading);
   line-height: var(--font-lineheight-main);
   font-weight: var(--font-weight-light);
   font-style: var(--font-style-italic);
@@ -43,7 +38,7 @@
 .heading-2 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
-  font-size: var(--font-size-smaller-heading-desktop);
+  font-size: var(--font-size-smaller-heading);
   line-height: var(--font-lineheight-main);
   font-weight: var(--font-weight-light);
   font-style: var(--font-style-italic);
@@ -52,7 +47,7 @@
 .sub-heading-1 {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
-  font-size: var(--font-size-big-subheading-desktop);
+  font-size: var(--font-size-big-subheading);
   line-height: var(--font-lineheight-main);
   font-weight: var(--font-weight-regular);
   font-style: var(--font-style-normal);
@@ -62,7 +57,7 @@
 .sub-heading-2 {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
-  font-size: var(--font-size-subheading-desktop);
+  font-size: var(--font-size-subheading);
   font-weight: var(--font-weight-extra-bold);
   font-style: var(--font-style-extra-bold);
   text-transform: var(--text-transform-heading);
@@ -71,7 +66,7 @@
 .sub-heading-3 {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
-  font-size: var(--font-size-subheading-desktop);
+  font-size: var(--font-size-subheading);
   line-height: var(--font-lineheight-smaller);
   font-weight: var(--font-weight-medium);
   font-style: var(--font-style-medium);
@@ -101,7 +96,7 @@
   li {
     font-family: var(--font-family-body);
     font-optical-sizing: var(--font-optical-sizing);
-    font-size: var(--font-size-nav-desktop);
+    font-size: var(--font-size-nav);
     font-weight: var(--font-weight-extra-bold);
     font-style: var(--font-style-extra-bold);
     text-transform: none;
@@ -119,5 +114,14 @@
     text-transform: none;
     letter-spacing: normal;
     text-decoration: none;
+  }
+}
+@media (min-width: 48rem) {
+  :root {
+    --font-size-heading: 8rem;
+    --font-size-smaller-heading: 4.5rem;
+    --font-size-big-subheading: 4rem;
+    --font-size-subheading: 2.5rem;
+    --font-size-text: 1.25rem;
   }
 }

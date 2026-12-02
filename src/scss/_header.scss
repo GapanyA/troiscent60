@@ -13,27 +13,20 @@ a {
   text-decoration: none;
 }
 .nav-links {
-  list-style: none;
-  display: flex;
-  gap: var(--layout-medium);
+  display: none;
 }
 #navcat {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  cursor: pointer;
-  gap: var(--layout-smaller);
+  display: none;
 }
+
 .nav-second-links {
   position: fixed;
   color: var(--color-text);
   background-color: var(--color-accent);
   display: flex;
   flex-direction: column;
-  justify-self: center;
+  justify-self: start;
   align-self: flex-start;
-  margin-top: -20px;
-  margin-right: 270px;
   padding: 0px var(--layout-medium) var(--layout-large);
   gap: var(--layout-smaller);
 
@@ -47,4 +40,48 @@ a {
 }
 .hidden {
   display: none;
+}
+#menu {
+  height: 2rem;
+  width: fit-content;
+}
+#cross {
+  height: 2rem;
+  width: fit-content;
+}
+#logo {
+  height: 3rem;
+  width: fit-content;
+}
+@media (min-width: 48rem) {
+  #navcat {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    gap: var(--layout-smaller);
+  }
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: var(--layout-medium);
+  }
+  .nav-second-links .mobilelinks {
+    display: none;
+  }
+  .nav-second-links {
+    justify-self: center;
+    align-self: flex-start;
+    margin-top: -20px;
+    margin-right: 330px;
+  }
+  #cross {
+    height: 3rem;
+  }
+  #logo {
+    height: 4.5rem;
+  }
+  #menu {
+    height: 3rem;
+  }
 }
