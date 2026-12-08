@@ -5,7 +5,7 @@ button {
   align-items: center;
   justify-content: center;
   background-color: transparent;
-  padding: var(--layout-smaller) var(--layout-large);
+  padding: var(--layout-smallest) var(--layout-small);
   color: var(--color-accent);
   border: 1px solid var(--color-accent);
   border-radius: var(--layout-small);
@@ -30,5 +30,11 @@ button {
   &:hover {
     color: var(--color-background);
     background-color: var(--color-accent);
+  }
+}
+
+@media (min-width: 48rem) {
+  button {
+    padding: var(--layout-smaller) var(--layout-large);
   }
 }

@@ -1,6 +1,12 @@
 article {
   overflow: hidden;
   color: var(--color-text);
+  display: flex;
+
+  .filters {
+    display: flex;
+    gap: var(--layout-smaller);
+  }
 }
 
 img {
@@ -8,13 +14,33 @@ img {
   height: auto;
 }
 .alaune {
+  flex-direction: column;
+  padding: var(--layout-larger) var(--layout-large);
   background-image: url("../img/orelsan-1.jpg?as=webp");
-  background-position: 45% -50px;
+  background-position: 45% 0px;
   background-size: auto 100%;
   background-repeat: no-repeat;
-  height: 95vh;
+  height: 90vh;
+  gap: var(--layout-large);
+  justify-content: center;
 
   img {
     display: none;
+  }
+  .informations {
+    display: flex;
+    flex-direction: column;
+    gap: var(--layout-smaller);
+  }
+}
+@media (min-width: 80rem) {
+  .alaune {
+    padding: var(--layout-larger) var(--layout-largest);
+    background-position: 0px -100px;
+    background-size: 100% auto;
+    height: 60vw;
+    .informations {
+      max-width: 60%;
+    }
   }
 }
