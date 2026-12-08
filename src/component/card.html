@@ -1,5 +1,5 @@
 <article
-  class="{{ type == 'alaune' ? 'alaune' : type == 'small' ? 'small' : type == 'medium' ? 'medium' : type == 'large' ? 'large' : type == 'big' ? 'big' : '' }}"
+  class="{{ type == 'alaune' ? 'alaune' : type == 'horizontal' ? 'horizontal' : type == 'main' ? 'main' : type == 'smallermain' ? 'smallermain' : type == 'long' ? 'long' : type == 'big' ? 'big' :'' }}"
 >
   <img src="{{ img }}" alt="{{ alt }}" />
   <div class="informations">
@@ -14,7 +14,9 @@
       ></include>
     </div>
     <h2>{{title}}</h2>
-    <p>{{description}}</p>
+    <h3>{{description}}</h3>
+    <p class="chapo">{{chapo}}</p>
+    <a class="continuer" href="./article.html">Continuer</a>
   </div>
   <include
     src="./component/button.html"

@@ -12,3 +12,27 @@ img,
 video {
   display: block;
 }
+body {
+  background-color: var(--color-background);
+}
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-text);
+}
+.horizontals {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 80rem) {
+  #concerts div {
+    display: flex;
+  }
+  #evenements div {
+    display: flex;
+  }
+  #culture div {
+    display: flex;
+  }
+}
