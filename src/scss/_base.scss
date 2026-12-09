@@ -26,6 +26,9 @@ section {
   display: flex;
   flex-direction: column;
 }
+.acceuil {
+  display: none;
+}
 @media (min-width: 80rem) {
   #concerts div {
     display: flex;
