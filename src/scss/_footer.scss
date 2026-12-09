@@ -1,0 +1,25 @@
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-accent);
+  gap: var(--layout-larger);
+  padding: var(--layout-large) 0px;
+  align-items: center;
+
+  svg {
+    fill: var(--color-text);
+  }
+  .infos {
+    display: flex;
+    flex-direction: row;
+    gap: var(--layout-large);
+  }
+  .legals {
+    color: var(--color-category);
+  }
+}
+@media (min-width: 48rem) {
+  .mainfooter {
+    // flex-direction: row;
+  }
+}
