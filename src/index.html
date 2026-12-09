@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <extends
     src="./layout/head.html"
     locals='{"Title": "Trois Cent 60", "desc":"Page d’acceuil du journal Trois Cent 60, qui se spécialise sur les évènements populaires, les concerts et les artistes musicaux."}'
@@ -7,6 +7,7 @@
   <body>
     <include src="./component/header.html"></include>
     <main>
+      <h1 class="acceuil">Acceuil</h1>
       <include
         src="./component/card.html"
         locals='{"type": "alaune", "img": "img/orelsan-2.jpg?as=webp", "alt": "Orelsan sur scène", "title": "Orelsan à genève", "description": "OrelSan sera de retour sur scène en 2026 avec une tournée inédite", "chapo": "", "filter1": "Concert", "filter2": "Nouveau" }'
