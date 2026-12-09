@@ -121,7 +121,7 @@ article p {
     text-decoration: none;
   }
 }
-button p {
+button a {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-nav-item);
@@ -129,8 +129,9 @@ button p {
   font-style: var(--font-style-normal);
   text-transform: none;
   letter-spacing: normal;
+  text-decoration: none;
 }
-article a {
+.continuer {
   font-family: var(--font-family-body);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: 1rem;

@@ -1,43 +1,35 @@
 <!doctype html>
 <html>
-  <head>
-    <meta charset="utf-8" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap"
-      rel="stylesheet"
-    />
-    <title>Trois Cent 60</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="scss/main.scss" />
-  </head>
+  <extends
+    src="./layout/head.html"
+    locals='{"Title": "Trois Cent 60", "desc":"Page d’acceuil du journal Trois Cent 60, qui se spécialise sur les évènements populaires, les concerts et les artistes musicaux."}'
+  ></extends>
   <body>
     <include src="./component/header.html"></include>
 
     <include
       src="./component/card.html"
-      locals='{"type": "alaune", "img": "img/orelsan-2.jpg?as=webp", "alt": "Orelsan sur scène", "title": "Orelsan à genève", "description": "OrelSan sera de retour sur scène en 2026 avec une tournée inédite", "chapo": ""}'
+      locals='{"type": "alaune", "img": "img/orelsan-2.jpg?as=webp", "alt": "Orelsan sur scène", "title": "Orelsan à genève", "description": "OrelSan sera de retour sur scène en 2026 avec une tournée inédite", "chapo": "" }'
     ></include>
     <section id="concerts">
       <h1>Concerts</h1>
       <div>
         <include
           src="./component/card.html"
-          locals='{"type": "main", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "main", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include>
         <div class="horizontals">
           <include
             src="./component/card.html"
-            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
           ></include
           ><include
             src="./component/card.html"
-            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
           ></include
           ><include
             src="./component/card.html"
-            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+            locals='{"type": "horizontal", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
           ></include>
         </div>
       </div>
@@ -47,15 +39,15 @@
       <div>
         <include
           src="./component/card.html"
-          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include>
         <include
           src="./component/card.html"
-          locals='{"type": "main", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "main", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include>
         <include
           src="./component/card.html"
-          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include>
       </div>
     </section>
@@ -66,20 +58,20 @@
       <h1>culture</h1>
       <include
         src="./component/card.html"
-        locals='{"type": "big", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "chapo"}'
+        locals='{"type": "big", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "chapo" }'
       ></include>
       <div>
         <include
           src="./component/card.html"
-          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include
         ><include
           src="./component/card.html"
-          locals='{"type": "long", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "long", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include
         ><include
           src="./component/card.html"
-          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": ""}'
+          locals='{"type": "smallermain", "img": "img/danista-1.jpg?as=webp", "alt": "Image description", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "" }'
         ></include>
       </div>
     </section>
