@@ -6,9 +6,9 @@
   border: 1px solid var(--color-second-category);
   border-radius: var(--layout-medium);
 
-  :hover {
+  &:hover {
     color: var(--color-accent);
-    border: var(--color-accent);
+    border-color: var(--color-accent);
   }
 }
 .first {
@@ -19,8 +19,8 @@
   border: 1px solid var(--color-category);
   border-radius: var(--layout-medium);
 
-  :hover {
+  &:hover {
     color: var(--color-accent);
-    border: var(--color-accent);
+    border-color: var(--color-accent);
   }
 }
