@@ -27,7 +27,8 @@
   --font-letter-spacing-small: -3%;
 }
 .heading-1,
-article h2 {
+article h2,
+h1 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-heading);
