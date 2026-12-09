@@ -11,8 +11,8 @@ footer {
   }
   .infos {
     display: flex;
-    flex-direction: column;
-    gap: var(--layout-larger);
+    flex-direction: row;
+    gap: var(--layout-large);
   }
   .legals {
     color: var(--color-category);
