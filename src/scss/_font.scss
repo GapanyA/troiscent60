@@ -27,8 +27,7 @@
   --font-letter-spacing-small: -3%;
 }
 .heading-1,
-article h2,
-h1 {
+article h2 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-heading);
@@ -37,7 +36,8 @@ h1 {
   font-style: var(--font-style-italic);
   text-transform: var(--text-transform-heading);
 }
-.heading-2 {
+.heading-2,
+h2 {
   font-family: var(--font-family-heading);
   font-optical-sizing: var(--font-optical-sizing);
   font-size: var(--font-size-smaller-heading);
