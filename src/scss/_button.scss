@@ -35,6 +35,7 @@ button {
 @media (min-width: 48rem) {
   button {
     padding: var(--layout-smaller) var(--layout-large);
+    align-self: end;
     &.yes {
       svg {
         height: 3rem;

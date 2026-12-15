@@ -24,38 +24,79 @@ section {
 }
 main {
   padding: var(--layout-medium) 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .horizontals {
   display: flex;
   flex-direction: column;
+  margin-top: var(--layout-medium);
 }
 .acceuil {
   display: none;
 }
 
-@media (min-width: 80rem) {
-  #concerts .layoutconcert {
-    display: flex;
-    gap: var(--layout-large);
-    justify-content: center;
+.pageindex {
+  main {
+    gap: var(--layout-larger);
+    section {
+      gap: var(--layout-medium);
 
-    .horizontals {
+      article {
+        margin-top: var(--layout-medium);
+      }
+      article:first-of-type {
+        margin-top: 0px;
+      }
+    }
+  }
+}
+
+@media (min-width: 80rem) {
+  #concerts {
+    gap: var(--layout-larger);
+    .layoutconcert {
+      display: flex;
       gap: var(--layout-large);
-      max-width: 50%;
       justify-content: center;
-    }
-    button {
-      justify-self: end;
+
+      .horizontals {
+        gap: var(--layout-large);
+        max-width: 50%;
+        justify-content: center;
+        margin-top: 0px;
+      }
     }
   }
-  #evenements div {
-    display: flex;
+  #evenements {
+    gap: var(--layout-larger);
+    div {
+      display: flex;
+      gap: 2.5vw;
+    }
   }
-  #culture div {
-    display: flex;
+  #culture {
+    gap: var(--layout-larger);
+    div {
+      display: flex;
+      gap: var(--layout-medium);
+    }
   }
 
   main {
     padding: var(--layout-larger) var(--layout-largest);
+    gap: var(--layout-largest);
+  }
+
+  .pageconcerts {
+    .layoutarticles {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+    }
+    .layoutarticles:nth-of-type(even) {
+      padding: 0px 5vw;
+    }
   }
 }
