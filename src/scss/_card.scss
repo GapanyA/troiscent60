@@ -32,6 +32,9 @@ article {
     flex-direction: column;
     gap: var(--layout-smaller);
   }
+  button {
+    align-self: auto;
+  }
 }
 .main {
   flex-direction: column;
@@ -132,7 +135,7 @@ article {
   img {
     object-fit: cover;
     width: 90vw;
-    height: auto;
+    height: 65vw;
   }
   .informations {
     display: flex;
@@ -179,38 +182,41 @@ article {
     .informations {
       max-width: 60%;
     }
+    button {
+      align-self: auto;
+    }
   }
   .main {
     img {
-      max-width: 560px;
-      max-height: 560px;
+      max-width: 35vw;
+      max-height: 35vw;
     }
   }
   .horizontal {
     flex-direction: row;
     img {
-      max-width: 250px;
-      max-height: 220px;
+      max-width: 15vw;
+      max-height: 12vw;
     }
   }
   .smallermain {
     img {
-      max-width: 350px;
-      max-height: 350px;
+      max-width: 20vw;
+      max-height: 20vw;
     }
   }
   .big {
     flex-direction: row;
     max-width: 1430px;
     img {
-      max-width: 900px;
-      max-height: 560px;
+      width: 52vw;
+      height: 32vw;
     }
   }
   .long {
     img {
-      max-width: 630px;
-      max-height: 360px;
+      max-width: 36vw;
+      max-height: 22vw;
     }
   }
 }

@@ -12,7 +12,7 @@ menu.addEventListener("click", () => {
   nav.classList.remove("hidden");
   menu.classList.add("hidden");
   cross.classList.remove("hidden");
-  if (window.innerWidth < 768) {
+  if (window.innerWidth < 1080) {
     secondMenu.classList.remove("hidden");
     mobileLinks.classList.remove("hidden");
   }
@@ -25,7 +25,7 @@ cross.addEventListener("click", () => {
   secondMenu.classList.add("hidden");
   chevronDown.classList.remove("hidden");
   chevronUp.classList.add("hidden");
-  if (window.innerWidth < 768) {
+  if (window.innerWidth < 1080) {
     secondMenu.classList.add("hidden");
     mobileLinks.classList.add("hidden");
   }

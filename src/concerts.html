@@ -4,15 +4,15 @@
     src="./layout/head.html"
     locals='{"Title": "Trois Cent 60 - Concerts", "desc":"Page de liste d’article de la catégorie concerts mis en avant par Trois Cents 60"}'
   ></extends>
-  <body>
+  <body class="pageconcerts">
     <include src="./component/header.html"></include>
     <main>
       <h1>Concerts</h1>
       <include
         src="./component/card.html"
-        locals='{"type": "big", "img": "img/danista-1.jpg?as=webp", "alt": "danista", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "Elle assurera l‘ouverture de la 22ème édition du festival.", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'
+        locals='{"type": "big", "img": "img/danista-1.jpg?as=webp", "alt": "danista", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "De jeunes artistes Suisses  arrivent au festival des créatives et s’affirment en tant que nouvelle figures de la Pop Suisse.", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'
       ></include>
-      <div>
+      <div class="layoutarticles">
         <include
           src="./component/card.html"
           locals='{"type": "smallermain", "img": "img/bigfront-oli.png?as=webp", "alt": "bigfront-oli", "title": "", "description": "Bigflo & Oli arrivent à Genève", "chapo": "Avec « Karma », Bigflo & Oli ouvrent un nouveau chapitre de leur carrière.", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'
@@ -27,10 +27,10 @@
         ></include
         ><include
           src="./component/card.html"
-          locals='{"type": "smallermainrp", "img": "img/scrorpions.jpg?as=webp", "alt": "scorpions", "title": "", "description": "Scorpions : les dieux du rock font vibrer Zurich", "chapo": "Les légendes allemandes débarquent au Hallenstadion le 17 juin 2027 pour une nuit de classiques qui ont traversé les décennies.", "filter1": "Concert", "filter2": "Nouveau" , "link": "./article.html"}'
+          locals='{"type": "smallermain", "img": "img/scrorpions.jpg?as=webp", "alt": "scorpions", "title": "", "description": "Scorpions : les dieux du rock font vibrer Zurich", "chapo": "Les légendes allemandes débarquent au Hallenstadion le 17 juin 2027 pour une nuit de classiques qui ont traversé les décennies.", "filter1": "Concert", "filter2": "Nouveau" , "link": "./article.html"}'
         ></include>
       </div>
-      <div>
+      <div class="layoutarticles">
         <include
           src="./component/card.html"
           locals='{"type": "long", "img": "img/pomme.jpg?as=webp", "alt": "pomme", "title": "", "description": "Pomme et Royal Blood aux Docks : deux mondes, une scène", "chapo": "La folk-pop délicate de Pomme et le rock lourd de Royal Blood s‘invitent à Lausanne pour une saison éclectique. ", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'
@@ -40,7 +40,7 @@
           locals='{"type": "long", "img": "img/massive-attack.webp?as=webp", "alt": "massive-attack", "title": "", "description": " Massive Attack ouvre Festi‘neuch en grandes pompes", "chapo": "Les pionniers du trip-hop investissent le Cargo pour l‘ouverture du festival, un moment «captivant et enivrant» promettent les organisateurs.", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'
         ></include>
       </div>
-      <div>
+      <div class="layoutarticles">
         <include
           src="./component/card.html"
           locals='{"type": "smallermain", "img": "img/hoshi.webp?as=webp", "alt": "hoshi", "title": "", "description": "Hoshi rattrape son rendez-vous manqué", "chapo": "Après son concert annulé en 2025, la chanteuse présente enfin son quatrième album «Bonjour docteur», le dimanche 13 juin", "filter1": "Concert", "filter2": "Nouveau", "link": "./article.html" }'

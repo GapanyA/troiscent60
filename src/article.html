@@ -7,29 +7,31 @@
   <body>
     <include src="./component/header.html"></include>
     <main class="articlepage">
-      <section class="titles">
+      <section class="sectiontitles">
         <img
           src="./img/danista-1.jpg?as=webp"
           alt="Danista, une jeune artite Suisse"
         />
-        <div class="filters">
-          <include
-            src="./component/filters.html"
-            locals='{"category": "first", "filter": "Évènement"}'
-          ></include>
-          <include
-            src="./component/filters.html"
-            locals='{"category": "other", "filter": "Nouveau"}'
-          ></include>
+        <div class="titles">
+          <div class="filters">
+            <include
+              src="./component/filters.html"
+              locals='{"category": "first", "filter": "Évènement"}'
+            ></include>
+            <include
+              src="./component/filters.html"
+              locals='{"category": "other", "filter": "Nouveau"}'
+            ></include>
+          </div>
+          <h1 class="heading-2">
+            Danista et MERCEE à genève au festival des créatives
+          </h1>
+          <h4 class="sub-heading-3">
+            De jeunes artistes Suisses arrivent au festival des créatives et
+            s’affirment en tant que nouvelle figures de la Pop Suisse.
+          </h4>
+          <p class="text-2">Aimée Diguant</p>
         </div>
-        <h1 class="heading-2">
-          Danista et MERCEE à genève au festival des créatives
-        </h1>
-        <h4 class="sub-heading-3">
-          De jeunes artistes Suisses arrivent au festival des créatives et
-          s’affirment en tant que nouvelle figures de la Pop Suisse.
-        </h4>
-        <p class="text-2">Aimée Diguant</p>
       </section>
       <section class="artist">
         <h2 class="sub-heading-1">Les artistes</h2>
