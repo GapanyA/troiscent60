@@ -22,6 +22,9 @@ section {
   align-items: center;
   color: var(--color-text);
 }
+main {
+  padding: 0px 15px;
+}
 .horizontals {
   display: flex;
   flex-direction: column;

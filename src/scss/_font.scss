@@ -98,6 +98,16 @@ article h4 {
   text-transform: none;
   letter-spacing: normal;
 }
+.text-3,
+.tarifs {
+  font-family: var(--font-family-body);
+  font-optical-sizing: var(--font-optical-sizing);
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-regular);
+  font-style: var(--font-style-normal);
+  text-transform: none;
+  letter-spacing: normal;
+}
 .nav-links {
   li {
     font-family: var(--font-family-body);
@@ -172,5 +182,8 @@ footer p {
   footer a,
   footer p {
     font-size: var(--font-size-text);
+  }
+  .text-3 {
+    font-size: var(--font-size-nav);
   }
 }

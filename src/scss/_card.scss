@@ -2,11 +2,10 @@ article {
   overflow: hidden;
   color: var(--color-text);
   display: flex;
-
-  .filters {
-    display: flex;
-    gap: var(--layout-smaller);
-  }
+}
+.filters {
+  display: flex;
+  gap: var(--layout-smaller);
 }
 .alaune {
   flex-direction: column;

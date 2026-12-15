@@ -6,7 +6,7 @@
   ></extends>
   <body>
     <include src="./component/header.html"></include>
-    <main>
+    <main class="articlepage">
       <section class="titles">
         <img
           src="./img/danista-1.jpg?as=webp"
@@ -15,97 +15,103 @@
         <div class="filters">
           <include
             src="./component/filters.html"
-            locals='"category": "first", "filter": "Évènement"'
+            locals='{"category": "first", "filter": "Évènement"}'
           ></include>
           <include
             src="./component/filters.html"
-            locals='{"category": "other", "filter": "Nouveau}"'
+            locals='{"category": "other", "filter": "Nouveau"}'
           ></include>
         </div>
-        <h1>Danista et MERCEE à genève au festival des créatives</h1>
-        <h4>
+        <h1 class="heading-2">
+          Danista et MERCEE à genève au festival des créatives
+        </h1>
+        <h4 class="sub-heading-3">
           De jeunes artistes Suisses arrivent au festival des créatives et
           s’affirment en tant que nouvelle figures de la Pop Suisse.
         </h4>
-        <p>Aimée Diguant</p>
+        <p class="text-2">Aimée Diguant</p>
       </section>
       <section class="artist">
-        <h2>Les artistes</h2>
-        <h3>Danista</h3>
-        <p>
-          Après quatre ans d'absence, 2026 marque le retour très attendu
-          de Danitsa (CH), chanteuse genevoise reconnue pour son mélange fluide
-          de hip-hop, soul et reggae. Signée sur le réputé label Big Dada, elle
-          ouvre un nouveau chapitre artistique placé sous le signe de la
-          maîtrise, de la confiance et de l'indépendance créative. Son premier
-          single, Miss Yo, introduit cette nouvelle ère: un titre chaleureux et
-          affirmé, mêlant soul, reggae et R&B, annonçant un projet plus large à
-          venir. Forte d'une solide expérience scénique et d'un public
-          international en croissance, Danitsa prépare un album centré sur les
-          thèmes de la famille, de la sororité, de l'amour et de la
-          réappropriation de soi. Elle assurera l'ouverture de la 22ème édition
-          du festival.
-        </p>
-        <div>
+        <h2 class="sub-heading-1">Les artistes</h2>
+        <div class="texts">
+          <h3 class="sub-heading-2">Danista</h3>
+          <p class="text-3">
+            Après quatre ans d'absence, 2026 marque le retour très attendu
+            de Danitsa (CH), chanteuse genevoise reconnue pour son mélange
+            fluide de hip-hop, soul et reggae. Signée sur le réputé label Big
+            Dada, elle ouvre un nouveau chapitre artistique placé sous le signe
+            de la maîtrise, de la confiance et de l'indépendance créative. Son
+            premier single, Miss Yo, introduit cette nouvelle ère: un titre
+            chaleureux et affirmé, mêlant soul, reggae et R&B, annonçant un
+            projet plus large à venir. Forte d'une solide expérience scénique et
+            d'un public international en croissance, Danitsa prépare un album
+            centré sur les thèmes de la famille, de la sororité, de l'amour et
+            de la réappropriation de soi. Elle assurera l'ouverture de la 22ème
+            édition du festival.
+          </p>
+        </div>
+        <div class="artistimage">
           <img
-            src="./img/danista-1.jpg?as=webp"
+            src="./img/danista-2.jpg?as=webp"
             alt="Danista, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
+            src="./img/danista-3.jpg?as=webp"
             alt="Danista, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
+            src="./img/danista-4.jpg?as=webp"
             alt="Danista, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
+            src="./img/danista-5.jpg?as=webp"
             alt="Danista, une jeune artiste Suisse"
           />
         </div>
-        <h3>MERCEE</h3>
-        <p>
-          MERCEE (CH) est une chanteuse zurichoise aux racines cubaines et
-          italiennes. Elle a grandi entre Celia Cruz à la maison et Aaliyah, Amy
-          Winehouse et Young Thug dans les écouteurs, et se trouve aujourd'hui
-          là où la jeune scène européenne invente un nouveau son. En 2020, SRF 3
-          la distingue comme Best Talent. Peu après, sa musique passe à la radio
-          en Suisse, en Allemagne et au Royaume-Uni. Après l'EP Venganza et de
-          nombreuses scènes de festival, elle a composé à Madrid un nouveau
-          répertoire: plus sombre, plus mûr, plus assumé. Le premier single
-          paraît fin octobre 2027. Sexy & Proud.
-        </p>
-        <div>
+        <div class="texts">
+          <h3 class="sub-heading-2">MERCEE</h3>
+          <p class="text-3">
+            MERCEE (CH) est une chanteuse zurichoise aux racines cubaines et
+            italiennes. Elle a grandi entre Celia Cruz à la maison et Aaliyah,
+            Amy Winehouse et Young Thug dans les écouteurs, et se trouve
+            aujourd'hui là où la jeune scène européenne invente un nouveau son.
+            En 2020, SRF 3 la distingue comme Best Talent. Peu après, sa musique
+            passe à la radio en Suisse, en Allemagne et au Royaume-Uni. Après
+            l'EP Venganza et de nombreuses scènes de festival, elle a composé à
+            Madrid un nouveau répertoire: plus sombre, plus mûr, plus assumé. Le
+            premier single paraît fin octobre 2027. Sexy & Proud.
+          </p>
+        </div>
+        <div class="artistimage">
           <img
-            src="./img/danista-1.jpg?as=webp"
-            alt="Danista, une jeune artiste Suisse"
+            src="./img/mercee-1.jpg?as=webp"
+            alt="MERCEE, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
-            alt="Danista, une jeune artiste Suisse"
+            src="./img/mercee-2.jpg?as=webp"
+            alt="MERCEE, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
-            alt="Danista, une jeune artiste Suisse"
+            src="./img/mercee-3.jpg?as=webp"
+            alt="MERCEE, une jeune artiste Suisse"
           />
           <img
-            src="./img/danista-1.jpg?as=webp"
-            alt="Danista, une jeune artiste Suisse"
+            src="./img/mercee-4.jpg?as=webp"
+            alt="MERCEE, une jeune artiste Suisse"
           />
         </div>
       </section>
       <section class="prices">
-        <h2>Les prix</h2>
-        <div>
-          <div>
+        <h2 class="sub-heading-1">Les prix</h2>
+        <div class="allprices">
+          <div class="tarifs">
             <p>Tarif plein</p>
             <p>Tarif réduit</p>
             <p>Tarif jeune</p>
             <p>Tarif 20 ans/20chf</p>
             <p>Membre PTR</p>
           </div>
-          <div>
+          <div class="tarifs price">
             <p>CHF 31.50</p>
             <p>CHF 26.40</p>
             <p>CHF 21.20</p>
@@ -118,18 +124,19 @@
           locals='{"icon": "yes", "label": "Voir plus"}'
         ></include>
       </section>
-      <section class="other">
+      <section class="otherarticles">
+        <h2 class="sub-heading-1">Articles similaires</h2>
         <include
-          src="./component/button.html"
-          locals='{"icon": "yes", "label": "Voir plus"}'
+          src="./component/card.html"
+          locals='{"type": "horizontal", "img": "img/bigfront-oli.png?as=webp", "alt": "Bigflo & Oli", "title": "", "description": "Bigflo & Oli arrivent à Genève ", "chapo": "", "filter1": "Concert", "filter2": "Soldes", "link": "./concerts.html" }'
+        ></include>
+        <include
+          src="./component/card.html"
+          locals='{"type": "horizontal", "img": "img/bigfront-oli.png?as=webp", "alt": "Bigflo & Oli", "title": "", "description": "Bigflo & Oli arrivent à Genève ", "chapo": "", "filter1": "Concert", "filter2": "Soldes", "link": "./concerts.html" }'
         ></include>
         <include
           src="./component/button.html"
-          locals='{"icon": "yes", "label": "Voir plus"}'
-        ></include>
-        <include
-          src="./component/button.html"
-          locals='{"icon": "yes", "label": "Voir plus"}'
+          locals='{"icon": "no", "label": "Voir plus"}'
         ></include>
       </section>
     </main>
