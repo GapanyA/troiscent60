@@ -32,9 +32,21 @@ main {
 .acceuil {
   display: none;
 }
+
 @media (min-width: 80rem) {
-  #concerts div {
+  #concerts .layoutconcert {
     display: flex;
+    gap: var(--layout-large);
+    justify-content: center;
+
+    .horizontals {
+      gap: var(--layout-large);
+      max-width: 50%;
+      justify-content: center;
+    }
+    button {
+      justify-self: end;
+    }
   }
   #evenements div {
     display: flex;

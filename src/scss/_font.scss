@@ -174,8 +174,8 @@ footer p {
 @media (min-width: 48rem) {
   :root {
     --font-size-heading: 8rem;
-    --font-size-smaller-heading: 4.5rem;
-    --font-size-big-subheading: 4rem;
+    --font-size-smaller-heading: 4rem;
+    --font-size-big-subheading: 3rem;
     --font-size-subheading: 2.5rem;
     --font-size-text: 1.25rem;
   }
@@ -185,5 +185,11 @@ footer p {
   }
   .text-3 {
     font-size: var(--font-size-nav);
+  }
+  article h3 {
+    font-size: 2rem;
+  }
+  article h4 {
+    font-size: 1.7rem;
   }
 }

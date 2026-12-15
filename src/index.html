@@ -14,7 +14,7 @@
     <main>
       <section id="concerts">
         <h2>Concerts</h2>
-        <div>
+        <div class="layoutconcert">
           <include
             src="./component/card.html"
             locals='{"type": "main", "img": "img/danista-1.jpg?as=webp", "alt": "danista", "title": "", "description": "Danista et Mercee à genève au festival des créatives", "chapo": "", "filter1": "Concert", "filter2": "Nouveau", "link": "./concerts.html" }'
@@ -34,6 +34,10 @@
             ></include>
           </div>
         </div>
+        <include
+          src="./component/button.html"
+          locals='{"icon": "no", "label": "Voir plus"}'
+        ></include>
       </section>
       <section id="evenements">
         <h2>Évènements</h2>
@@ -51,6 +55,10 @@
             locals='{"type": "smallermain", "img": "img/festwhisky.png?as=webp", "alt": "festwhisky", "title": "", "description": "6e Festival du whisky et de la musique de Zurich", "chapo": "", "filter1": "Evènements", "filter2": "Nouveau", "link": "./concerts.html" }'
           ></include>
         </div>
+        <include
+          src="./component/button.html"
+          locals='{"icon": "no", "label": "Voir plus"}'
+        ></include>
       </section>
       <section id="reseaux">
         <h2>Réseaux sociaux</h2>
@@ -75,6 +83,10 @@
             locals='{"type": "smallermain", "img": "img/epaves.jpeg?as=webp", "alt": "Image description", "title": "", "description": "La plus vieille épave du monde.", "chapo": "", "filter1": "Culture", "filter2": "Nouveau", "link": "./concerts.html" }'
           ></include>
         </div>
+        <include
+          src="./component/button.html"
+          locals='{"icon": "no", "label": "Voir plus"}'
+        ></include>
       </section>
     </main>
     <include src="./component/footer.html"></include>

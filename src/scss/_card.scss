@@ -131,7 +131,7 @@ article {
   }
   img {
     object-fit: cover;
-    width: 90vw;
+    width: 60vw;
     height: auto;
   }
   .informations {
@@ -182,15 +182,15 @@ article {
   }
   .main {
     img {
-      max-width: 560px;
-      max-height: 560px;
+      max-width: 35vw;
+      max-height: 35vw;
     }
   }
   .horizontal {
     flex-direction: row;
     img {
-      max-width: 250px;
-      max-height: 220px;
+      max-width: 15vw;
+      max-height: 12vw;
     }
   }
   .smallermain {
