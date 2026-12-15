@@ -23,7 +23,7 @@ section {
   color: var(--color-text);
 }
 main {
-  padding: 0px 15px;
+  padding: var(--layout-medium) 15px;
 }
 .horizontals {
   display: flex;
@@ -41,5 +41,9 @@ main {
   }
   #culture div {
     display: flex;
+  }
+
+  main {
+    padding: var(--layout-larger) var(--layout-largest);
   }
 }

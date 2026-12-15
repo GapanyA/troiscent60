@@ -20,21 +20,26 @@ button {
     }
   }
 
-  &.yes {
-    svg {
-      height: 3rem;
-      fill: var(--color-accent);
-    }
-  }
-
   &:hover {
     color: var(--color-background);
     background-color: var(--color-accent);
   }
 }
-
+.yes {
+  svg {
+    height: 100%;
+    justify-content: center;
+    fill: var(--color-accent);
+  }
+}
 @media (min-width: 48rem) {
   button {
     padding: var(--layout-smaller) var(--layout-large);
+    &.yes {
+      svg {
+        height: 3rem;
+        fill: var(--color-accent);
+      }
+    }
   }
 }
