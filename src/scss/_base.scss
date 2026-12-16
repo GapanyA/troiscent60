@@ -71,14 +71,14 @@ main {
   }
   #evenements {
     gap: var(--layout-larger);
-    div {
+    .layoutevents {
       display: flex;
       gap: 2.5vw;
     }
   }
   #culture {
     gap: var(--layout-larger);
-    div {
+    .layoutculture {
       display: flex;
       gap: var(--layout-medium);
     }

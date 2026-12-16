@@ -1,9 +1,9 @@
 <article
   class="{{ type == 'alaune' ? 'alaune' : type == 'horizontal' ? 'horizontal' : type == 'main' ? 'main' : type == 'smallermain' ? 'smallermain' : type == 'long' ? 'long' : type == 'big' ? 'big' :'' }}"
 >
-  <a href="{{link}}">
-    <img src="{{ img }}" alt="{{ alt }}" />
-    <div class="informations">
+  <a href="{{link}}"> <img src="{{ img }}" alt="{{ alt }}" /></a>
+  <div class="informations">
+    <a href="{{link}}">
       <div class="filters">
         <include
           src="./component/filters.html"
@@ -14,14 +14,14 @@
           locals='{"category": "other", "filter": "{{filter2}}"}'
         ></include>
       </div>
-      <h2>{{title}}</h2>
-      <h3>{{description}}</h3>
-      <h4 class="chapo">{{chapo}}</h4>
-      <a class="continuer" href="./article.html">Continuer</a>
-    </div>
-    <include
-      src="./component/button.html"
-      locals='{"icon": "no", "label": "Voir plus"}'
-    ></include
-  ></a>
+    </a>
+    <h2>{{title}}</h2>
+    <a href="{{link}}"><h3>{{description}}</h3></a>
+    <a href="{{link}}"><h4 class="chapo">{{chapo}}</h4></a>
+    <a href="{{link}}"><p class="continuer">Continuer</p></a>
+  </div>
+  <include
+    src="./component/button.html"
+    locals='{"icon": "no", "label": "Voir plus"}'
+  ></include>
 </article>

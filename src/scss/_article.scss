@@ -50,6 +50,7 @@
 }
 .prices {
   display: flex;
+  width: 100%;
 
   button {
     align-self: end;
@@ -66,7 +67,7 @@
 }
 .allprices {
   display: flex;
-  width: 100%;
+  width: 40%;
   justify-content: space-between;
 }
 .otherarticles {
