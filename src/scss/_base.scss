@@ -28,10 +28,6 @@ main {
   flex-direction: column;
   align-items: center;
   overflow: hidden;
-  background-image: url(../img/background.png?as=webp);
-  background-position: center 63%;
-  background-repeat: no-repeat;
-  background-size: 800px;
 }
 .horizontals {
   display: flex;
@@ -53,6 +49,10 @@ main {
   main {
     align-items: center;
     gap: var(--layout-larger);
+    background-image: url(../img/background.png?as=webp);
+    background-position: center 63%;
+    background-repeat: no-repeat;
+    background-size: 800px;
     section {
       align-items: center;
       gap: var(--layout-medium);
@@ -119,7 +119,7 @@ main {
       border-color: var(--color-text);
     }
   }
-  main {
+  .pageindex main {
     background-position: center 65%;
     background-repeat: no-repeat;
     background-size: 100%;
@@ -160,11 +160,12 @@ main {
   main {
     padding: var(--layout-larger) var(--layout-largest);
     gap: var(--layout-largest);
+  }
+  .pageindex main {
     background-position: center 62%;
     background-repeat: no-repeat;
     background-size: 100%;
   }
-
   .pageconcerts {
     .layoutarticles {
       display: flex;
