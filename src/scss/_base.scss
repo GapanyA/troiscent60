@@ -36,11 +36,20 @@ main {
 .acceuil {
   display: none;
 }
+.layoutconcert {
+  align-items: center;
 
+  .horizontals {
+    align-items: center;
+  }
+}
 .pageindex {
+  align-items: center;
   main {
+    align-items: center;
     gap: var(--layout-larger);
     section {
+      align-items: center;
       gap: var(--layout-medium);
 
       article {
@@ -49,6 +58,34 @@ main {
       article:first-of-type {
         margin-top: 0px;
       }
+    }
+  }
+}
+
+.back {
+  position: fixed;
+  left: 8%;
+  top: 10vh;
+
+  svg {
+    width: 10vw;
+    height: 10vw;
+    max-width: 60px;
+    max-height: 60px;
+  }
+}
+
+@media (min-width: 48rem) {
+  .back {
+    position: fixed;
+    left: 8%;
+    top: 14vh;
+
+    svg {
+      width: 10vw;
+      height: 10vw;
+      max-width: 60px;
+      max-height: 60px;
     }
   }
 }
